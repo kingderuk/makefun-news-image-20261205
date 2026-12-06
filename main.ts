@@ -1,4 +1,8 @@
-// main.ts — entrypoint for the make.fun news-image-20261205 submission.
+// main.ts — entrypoint for the make.fun news-image-20261205 submission (v4).
+// Copies page.html and entry.png (the consensus newspaper sheet for Saturday
+// 5 December 2026, recomposed: 44 dated stories, 13 pictured — Papua 62 leads,
+// Gambia second, Hormuz third; Delhi AQI, the Nvidia Taiwan probe, Yas Marina
+// qualifying and AirAsia Move promoted to pictured cards) into the output dir.
 // Copies page.html and entry.png (the "Saturday, By the Numbers" ledger sheet:
 // 32 sourced stories for Saturday 5 December 2026, 8 giant-number features,
 // Papua 62 first, Bitcoin's $41,541 flash low second, the Hormuz F-16 file
