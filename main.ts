@@ -1,4 +1,8 @@
-// THE WORLD IN ONE DAY — Saturday 5 December 2026.
+// main.ts — entrypoint for the make.fun news-image-20261205 submission.
+// Copies page.html and entry.png (the "Saturday, By the Numbers" ledger sheet:
+// 32 sourced stories for Saturday 5 December 2026, 8 giant-number features,
+// Papua 62 first, Bitcoin's $41,541 flash low second, the Hormuz F-16 file
+// closed by the number 0) into the output directory.
 // One page summing up the day's world news: 44 dated stories, 10 regions,
 // 20 fields — a pilot fished from the Strait of Hormuz by a robot boat,
 // Papua counting 62 dead after a hoax-lit week and Gambia voting by marble
